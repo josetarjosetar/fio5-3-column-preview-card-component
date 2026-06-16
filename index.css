@@ -115,8 +115,6 @@ body {
   font-family: "Lexend Deca", open-sans;
 }
 
-/* note: use functional CSS something? */
-
 .cta-text-color-1 {
   color: var(--cta-text-color-1);
 }
@@ -132,7 +130,7 @@ body {
 @media (min-width: 768px) {
   .container {
     flex-direction: row;
-    max-width: max(70%, 500px);
+    width: fit-content;
   }
 
   .card {
